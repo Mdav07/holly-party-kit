@@ -14,5 +14,5 @@ Run the tests with `npm test`. There is nothing to install.
 ## Before the party
 
 1. Count the guests.
-2. Recieve the RSVPs.
+2. Receive the RSVPs.
 3. Bake the cookies.
